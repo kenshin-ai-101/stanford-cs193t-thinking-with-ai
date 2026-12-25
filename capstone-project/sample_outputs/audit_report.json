@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "input_file": "capstone-project/sample_inputs/hyperscaler_capex_brief.json",
+  "output_draft": "capstone-project/sample_outputs/wechat_draft.md",
+  "math_verification": {
+    "company_count": 5,
+    "total_capex_m": 230422,
+    "total_ocf_m": 198600,
+    "total_fcf_m": -31822,
+    "capex_to_ocf_pct": 116.02,
+    "negative_fcf_companies": [
+      "Alphabet",
+      "Amazon",
+      "Meta",
+      "Oracle"
+    ]
+  },
+  "budget_preflight": {
+    "model": "claude-sonnet-4-6",
+    "estimated_input_tokens": 1437,
+    "estimated_output_tokens": 1200,
+    "estimated_cost_usd": 0.02231,
+    "per_call_cap_usd": 0.5,
+    "within_budget": true
+  },
+  "findings_count": 0,
+  "findings": [],
+  "human_signoff_required": true
+}
