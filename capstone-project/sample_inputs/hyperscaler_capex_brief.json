@@ -1,0 +1,77 @@
+{
+  "topic": "2026 Q3 美国五大云巨头 AI 资本开支与自由现金流压力实测",
+  "author": "Kenshin Shen",
+  "channel": "WeChat Public Account (write · teach · build)",
+  "as_of_date": "2026-12-25",
+  "human_opening_thesis": "过去十年在金融市场里，我习惯把一切信号都压缩成赔率与现金流；但真正下场跑完 AI 工作流后再看 2026 年三季报，你会发现云巨头 CapEx 占经营现金流突破 116% 绝不是一句“AI 泡沫”就能概括的——真正决定风险边界的，是表外融资租赁与非 AI 资本开支的拆分口径。",
+  "sources": [
+    {
+      "id": "src_capex_report",
+      "title": "The Capex Report — Hyperscaler Capital Spending (Dec 15, 2026)",
+      "url": "https://www.thecapex.report/hyperscaler-capex",
+      "tier": "primary_aggregator_sec",
+      "published_date": "2026-12-15"
+    },
+    {
+      "id": "src_amcompute",
+      "title": "American Compute — Hyperscaler Capex by Company (2026)",
+      "url": "https://www.amcompute.com/hyperscaler-capex",
+      "tier": "primary_aggregator_sec",
+      "published_date": "2026-09-30"
+    },
+    {
+      "id": "src_btc_etf",
+      "title": "TradingView / Cointelegraph — Bitcoin ETFs draw $282M on Christmas Eve",
+      "url": "https://www.tradingview.com/news/cointelegraph:22007d11c094b:0-bitcoin-etfs-draw-282m-on-christmas-eve-reversing-weekly-outflows/",
+      "tier": "market_news",
+      "published_date": "2026-12-24"
+    }
+  ],
+  "financial_rows": [
+    {
+      "company": "Microsoft",
+      "quarter": "Sep 2026",
+      "capex_m": 39367,
+      "ocf_m": 58000,
+      "reported_fcf_m": 18633
+    },
+    {
+      "company": "Alphabet",
+      "quarter": "Sep 2026",
+      "capex_m": 51355,
+      "ocf_m": 42290,
+      "reported_fcf_m": -9065
+    },
+    {
+      "company": "Amazon",
+      "quarter": "Sep 2026",
+      "capex_m": 77259,
+      "ocf_m": 42422,
+      "reported_fcf_m": -34837
+    },
+    {
+      "company": "Meta",
+      "quarter": "Sep 2026",
+      "capex_m": 33942,
+      "ocf_m": 32785,
+      "reported_fcf_m": -1157
+    },
+    {
+      "company": "Oracle",
+      "quarter": "Aug 2026",
+      "capex_m": 28499,
+      "ocf_m": 23103,
+      "reported_fcf_m": -5396
+    }
+  ],
+  "trailing_4q_capex_b": 691,
+  "methodological_caveats": [
+    "公司级物业与设备采购（CapEx）包含 Amazon 物流仓库、办公楼与零售设施等非 AI 支出。",
+    "报表 CapEx 未计入通过融资租赁（Finance Leases）获取的数据中心算力设备，以及五大云巨头之外的算力基建支出。",
+    "Oracle 财季截止日为 2026 年 8 月（非 9 月），跨公司对比需留意时间错位。"
+  ],
+  "btc_etf_context": {
+    "daily_inflow_m": 282,
+    "note": "2026 年平安夜美国现货比特币 ETF 单日净流入约 $282M，逆转周度流出；但单日资金流向波动大，与云巨头百亿级实体基建 CapEx 属于不同流动性层级，不构成直接因果。"
+  }
+}
